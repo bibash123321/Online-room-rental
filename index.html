@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roomio - Online Room Rental System</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="assets/js/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header / Navbar -->
+    <header class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center gap-2">
+                    <span class="font-bold text-2xl text-primary">Roomio.</span>
+                </div>
+                
+                <!-- Links -->
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#" class="text-gray-600 hover:text-primary font-medium">Home</a>
+                    <a href="#rooms" class="text-gray-600 hover:text-primary font-medium">Rooms</a>
+                    <a href="#contact" class="text-gray-600 hover:text-primary font-medium">Contact</a>
+                </nav>
+
+                <!-- Auth Buttons -->
+                <div class="flex items-center space-x-3">
+                    <a href="login.html" class="text-gray-600 hover:text-primary font-medium px-3 py-2 rounded-md hover:bg-gray-50">Log In</a>
+                    <a href="register.html" class="bg-primary hover:bg-indigo-700 text-white px-4 py-2 rounded-md font-medium">Sign Up</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="bg-white py-16 md:py-24 border-b border-gray-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+                Find Your Perfect Living Space
+            </h1>
+            <p class="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">
+                Easily search and book rooms, flats, and apartments with transparent pricing and real owner contacts.
+            </p>
+
+            <!-- Simple Search Block -->
+            <div class="max-w-3xl mx-auto bg-gray-50 border border-gray-200 rounded-lg p-4 flex flex-col md:flex-row gap-4">
+                <input type="text" placeholder="Location (e.g. Kathmandu)" class="flex-1 px-4 py-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent">
+                <select class="px-4 py-3 border border-gray-300 rounded-md bg-white focus:outline-none focus:ring-2 focus:ring-primary">
+                    <option>Any Type</option>
+                    <option>Single Room</option>
+                    <option>Flat / Apartment</option>
+                </select>
+                <button class="bg-primary hover:bg-indigo-700 text-white font-semibold px-8 py-3 rounded-md">
+                    Search
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Listing Section -->
+    <section id="rooms" class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="mb-10 text-center">
+                <h2 class="text-3xl font-bold text-gray-900 mb-2">Featured Rooms</h2>
+                <p class="text-gray-600">Discover top-rated properties across the country.</p>
+            </div>
+
+            <!-- Simple Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Card 1 -->
+                <div class="bg-white rounded-lg border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <div class="h-48 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=800&q=80" alt="Room" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-bold text-gray-900">Standard Single Room</h3>
+                            <span class="text-lg font-bold text-primary">Rs. 8,000</span>
+                        </div>
+                        <p class="text-gray-600 mb-4 text-sm">Baneshwor, Kathmandu</p>
+                        <div class="flex gap-4 text-sm text-gray-600 border-t border-gray-100 pt-4">
+                            <span>1 Bed</span>
+                            <span>Attached Bath</span>
+                            <span>WiFi</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-lg border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <div class="h-48 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80" alt="Room" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-bold text-gray-900">Fully Furnished 2BHK</h3>
+                            <span class="text-lg font-bold text-primary">Rs. 25,000</span>
+                        </div>
+                        <p class="text-gray-600 mb-4 text-sm">Lakeside, Pokhara</p>
+                        <div class="flex gap-4 text-sm text-gray-600 border-t border-gray-100 pt-4">
+                            <span>2 Beds</span>
+                            <span>2 Baths</span>
+                            <span>Parking</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-lg border border-gray-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <div class="h-48 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1502672260266-1c1ea2e5098c?w=800&q=80" alt="Room" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-5">
+                        <div class="flex justify-between items-start mb-2">
+                            <h3 class="text-lg font-bold text-gray-900">Spacious Flat</h3>
+                            <span class="text-lg font-bold text-primary">Rs. 15,000</span>
+                        </div>
+                        <p class="text-gray-600 mb-4 text-sm">Patan, Lalitpur</p>
+                        <div class="flex gap-4 text-sm text-gray-600 border-t border-gray-100 pt-4">
+                            <span>1 Hall</span>
+                            <span>Kitchen</span>
+                            <span>Water</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Simple Footer -->
+    <footer id="contact" class="bg-gray-900 text-gray-300 py-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-sm border-t border-gray-800 pt-8">
+            <p class="mb-4">Kathmandu, Nepal | support@roomio.com | 9749370321</p>
+            <p>&copy; 2026 Roomio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
